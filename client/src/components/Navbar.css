@@ -1,0 +1,13 @@
+.navbar{
+    background-color: lightseagreen;
+    color: whitesmoke;
+    text-decoration: none;
+    display: flex;
+    justify-content: space-between;
+}
+
+.navbar a{
+    text-decoration: none;
+    color: whitesmoke;
+    padding: 20px;
+}
